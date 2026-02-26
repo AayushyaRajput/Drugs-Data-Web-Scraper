@@ -1,0 +1,388 @@
+[
+  {
+    "drug_name": "Protonix",
+    "url": "https://www.drugs.com/protonix.html",
+    "generic_name": "pantoprazole (oral/injection) [ pan-TOE-pra-zole ] Drug class: Proton pump inhibitors",
+    "brand_names": [],
+    "drug_class": [
+      "pantoprazole",
+      "Proton pump inhibitors"
+    ],
+    "related_conditions": [
+      "Duodenal Ulcer",
+      "Barrett's Esophagus",
+      "Erosive Esophagitis",
+      "GERD"
+    ]
+  },
+  {
+    "drug_name": "Quazepam",
+    "url": "https://www.drugs.com/mtm/quazepam.html",
+    "generic_name": "quazepam [ KWAY-ze-pam ]",
+    "brand_names": [
+      "name: Doral Dosage form: oral tablet (15 mg) Drug class: Benzodiazepines"
+    ],
+    "drug_class": [
+      "Doral",
+      "Benzodiazepines"
+    ],
+    "related_conditions": [
+      "birth control",
+      "seizures",
+      "Drowsiness",
+      "agitation"
+    ]
+  },
+  {
+    "drug_name": "Quinapril",
+    "url": "https://www.drugs.com/mtm/quinapril.html",
+    "generic_name": "quinapril [ KWIN-a-pril ]",
+    "brand_names": [
+      "name: Accupril Dosage form: oral tablet (10 mg; 20 mg; 40 mg; 5 mg) Drug class: Angiotensin Converting Enzyme Inhibitors"
+    ],
+    "drug_class": [
+      "Angiotensin Converting Enzyme Inhibitors",
+      "Accupril"
+    ],
+    "related_conditions": [
+      "liver disease",
+      "High Blood Pressure",
+      "Alport Syndrome",
+      "sore throat",
+      "Left Ventricular Dysfunction"
+    ]
+  },
+  {
+    "drug_name": "Rabeprazole",
+    "url": "https://www.drugs.com/mtm/rabeprazole.html",
+    "generic_name": "rabeprazole [ ra-BEP-ra-zole ]",
+    "brand_names": [
+      "names: AcipHex",
+      "AcipHex Sprinkle Dosage form: oral delayed release tablet (20 mg) Drug class: Proton pump inhibitors"
+    ],
+    "drug_class": [
+      "AcipHex",
+      "AcipHex Sprinkle",
+      "Proton pump inhibitors"
+    ],
+    "related_conditions": [
+      "Zollinger-Ellison syndrome",
+      "Duodenal Ulcer",
+      "liver disease",
+      "duodenal ulcer",
+      "sore throat",
+      "erosive esophagitis",
+      "Erosive Esophagitis",
+      "Duodenal Ulcer Prophylaxis",
+      "Barrett's Esophagus"
+    ]
+  },
+  {
+    "drug_name": "Quassia",
+    "url": "https://www.drugs.com/npp/quassia.html",
+    "generic_name": "",
+    "brand_names": [],
+    "drug_class": [],
+    "related_conditions": []
+  },
+  {
+    "drug_name": "Prevnar 20",
+    "url": "https://www.drugs.com/prevnar.html",
+    "generic_name": "Pneumococcal 20-valent conjugate vaccine [ NOO-moe-KOK-al-VAY-lent-KON-joo-gate-VAX-een ] Dosage form: intramuscular injection Drug class: Bacterial vaccines",
+    "brand_names": [],
+    "drug_class": [
+      "Pneumococcal 20-valent conjugate vaccine",
+      "Bacterial vaccines"
+    ],
+    "related_conditions": [
+      "Pneumococcal Disease Prophylaxis",
+      "prevent pneumococcal disease"
+    ]
+  },
+  {
+    "drug_name": "Prednisolone",
+    "url": "https://www.drugs.com/prednisolone.html",
+    "generic_name": "prednisolone [ pred-NIS-oh-lone ]",
+    "brand_names": [
+      "oral syrup",
+      "Orapred",
+      "oral tablet",
+      "Hydeltra-T.B.A.",
+      "oral suspension",
+      "names: Flo-Pred",
+      "Predicort",
+      "Cotolone",
+      "... show all 15 brands Prelone",
+      "Hydeltrasol",
+      "Veripred 20",
+      "Pediapred",
+      "and others Dosage forms: oral liquid",
+      "Bubbli-Pred",
+      "Millipred",
+      "Medicort",
+      "Predcor",
+      "Key-Pred",
+      "oral disintegrating tablet Drug class: Glucocorticoids"
+    ],
+    "drug_class": [
+      "Orapred",
+      "Millipred",
+      "Glucocorticoids",
+      "... show all 15 brands",
+      "Flo-Pred",
+      "Veripred 20",
+      "Pediapred"
+    ],
+    "related_conditions": [
+      "fluid retention",
+      "Allergies",
+      "Asthma, acute",
+      "Bullous Pemphigoid"
+    ]
+  },
+  {
+    "drug_name": "Risperdal",
+    "url": "https://www.drugs.com/risperdal.html",
+    "generic_name": "risperidone (oral) [ ris-PER-i-done ] Drug class: Atypical antipsychotics",
+    "brand_names": [],
+    "drug_class": [
+      "risperidone",
+      "Atypical antipsychotics"
+    ],
+    "related_conditions": [
+      "Mania",
+      "Autism",
+      "agitation"
+    ]
+  },
+  {
+    "drug_name": "Potassium Chloride",
+    "url": "https://www.drugs.com/potassium_chloride.html",
+    "generic_name": "potassium chloride [ poe-TASS-ee-um ]",
+    "brand_names": [
+      "names: Kal Potassium 99",
+      "K-Tab Drug class: Minerals and electrolytes",
+      "Klor-Con"
+    ],
+    "drug_class": [
+      "K-Tab",
+      "Klor-Con",
+      "Minerals and electrolytes"
+    ],
+    "related_conditions": [
+      "Prevention of Hypokalemia"
+    ]
+  },
+  {
+    "drug_name": "Qbrexza (Topical application)",
+    "url": "https://www.drugs.com/cons/qbrexza.html",
+    "generic_name": "glycopyrronium tosylate [ glye-koe-pir-OH-nee-um-TOS-i-late ] Drug class: Miscellaneous topical agents",
+    "brand_names": [],
+    "drug_class": [
+      "glycopyrronium tosylate",
+      "Miscellaneous topical agents"
+    ],
+    "related_conditions": [
+      "Hyperhidrosis"
+    ]
+  },
+  {
+    "drug_name": "Praluent",
+    "url": "https://www.drugs.com/praluent.html",
+    "generic_name": "alirocumab Dosage form: Prefilled pen (autoinjector) for subcutaneous use Drug class: PCSK9 inhibitors",
+    "brand_names": [],
+    "drug_class": [
+      "PCSK9 inhibitors",
+      "alirocumab"
+    ],
+    "related_conditions": [
+      "High Cholesterol",
+      "High Cholesterol, Familial Homozygous",
+      "High Cholesterol, Familial Heterozygous",
+      "Cardiovascular Risk Reduction"
+    ]
+  },
+  {
+    "drug_name": "Prazosin",
+    "url": "https://www.drugs.com/mtm/prazosin.html",
+    "generic_name": "prazosin [ PRA-zoe-sin ]",
+    "brand_names": [
+      "peripherally acting",
+      "name: Minipress Dosage form: oral capsule (1 mg; 2 mg; 5 mg) Drug class: Antiadrenergic agents"
+    ],
+    "drug_class": [
+      "Minipress",
+      "Antiadrenergic agents, peripherally acting"
+    ],
+    "related_conditions": [
+      "Benign Prostatic Hyperplasia",
+      "cataract",
+      "High Blood Pressure",
+      "diabetes",
+      "sweating",
+      "Anxiety and Stress",
+      "drowsiness"
+    ]
+  },
+  {
+    "drug_name": "Paragard",
+    "url": "https://www.drugs.com/paragard.html",
+    "generic_name": "copper intrauterine device Dosage form: intrauterine device Drug class: Miscellaneous vaginal agents",
+    "brand_names": [],
+    "drug_class": [
+      "Miscellaneous vaginal agents"
+    ],
+    "related_conditions": [
+      "Birth Control"
+    ]
+  },
+  {
+    "drug_name": "Qvar Redihaler",
+    "url": "https://www.drugs.com/mtm/qvar-redihaler.html",
+    "generic_name": "beclomethasone inhalation [ be-kloe-METH-a-sone ] Drug class: Inhaled corticosteroids",
+    "brand_names": [],
+    "drug_class": [
+      "beclomethasone inhalation",
+      "Inhaled corticosteroids"
+    ],
+    "related_conditions": [
+      "viral infection",
+      "measles",
+      "sore throat",
+      "surgery",
+      "sweating",
+      "Asthma, Maintenance",
+      "infection"
+    ]
+  },
+  {
+    "drug_name": "Rocephin Injection",
+    "url": "https://www.drugs.com/rocephin.html",
+    "generic_name": "ceftriaxone (injection) [ SEF-trye-AX-one ] Drug class: Third generation cephalosporins",
+    "brand_names": [],
+    "drug_class": [
+      "Third generation cephalosporins",
+      "ceftriaxone"
+    ],
+    "related_conditions": [
+      "Bacterial Endocarditis Prevention",
+      "viral infection",
+      "Bone infection",
+      "Bacterial Infection",
+      "gallbladder disease"
+    ]
+  },
+  {
+    "drug_name": "Propranolol",
+    "url": "https://www.drugs.com/propranolol.html",
+    "generic_name": "propranolol [ pro-PRAN-oh-lol ]",
+    "brand_names": [
+      "... show all 5 dosage forms oral liquid (4.28 mg/mL)",
+      "InnoPran XL",
+      "oral tablet (10 mg; 20 mg; 40 mg; 60 mg; 80 mg) Drug classes: Group II antiarrhythmics",
+      "Inderal",
+      "Inderal XL",
+      "Inderal LA",
+      "Propranolol Hydrochloride ER Dosage forms: intravenous solution (1 mg/mL)",
+      "names: Hemangeol",
+      "oral capsule",
+      "extended release (120 mg; 160 mg; 60 mg; 80 mg)",
+      "oral solution (20 mg/5 mL; 40 mg/5 mL)",
+      "Non-cardioselective beta blockers"
+    ],
+    "drug_class": [
+      "InnoPran XL",
+      "Inderal",
+      "Hemangeol",
+      "... show all 5 dosage forms",
+      "Inderal XL",
+      "Inderal LA",
+      "Group II antiarrhythmics",
+      "Non-cardioselective beta blockers"
+    ],
+    "related_conditions": [
+      "prevent migraine",
+      "Akathisia",
+      "anxiety",
+      "Benign Essential Tremor"
+    ]
+  },
+  {
+    "drug_name": "Qudexy XR (Oral)",
+    "url": "https://www.drugs.com/cons/qudexy-xr.html",
+    "generic_name": "topiramate [ toe-PIR-a-mate ] Other brand names of topiramate include: Eprontia , Qudexy XR, Topamax , Topiragen , Trokendi XR Drug class: Carbonic anhydrase inhibitor anticonvulsants",
+    "brand_names": [],
+    "drug_class": [
+      "Topiragen",
+      "Topamax",
+      "Trokendi XR",
+      "Eprontia",
+      "Carbonic anhydrase inhibitor anticonvulsants",
+      "topiramate"
+    ],
+    "related_conditions": [
+      "Lennox-Gastaut Syndrome",
+      "Migraine Prevention",
+      "Seizures",
+      "Seizure Prevention"
+    ]
+  },
+  {
+    "drug_name": "Risdiplam",
+    "url": "https://www.drugs.com/mtm/risdiplam.html",
+    "generic_name": "risdiplam [ ris-DIP-lam ]",
+    "brand_names": [
+      "oral tablet (5 mg) Drug class: Miscellaneous uncategorized agents",
+      "name: Evrysdi Dosage forms: oral powder for reconstitution (0.75 mg/mL)"
+    ],
+    "drug_class": [
+      "Evrysdi",
+      "Miscellaneous uncategorized agents"
+    ],
+    "related_conditions": [
+      "spinal muscular atrophy",
+      "birth control",
+      "sore throat",
+      "Spinal Muscular Atrophy",
+      "infection"
+    ]
+  },
+  {
+    "drug_name": "Rinvoq",
+    "url": "https://www.drugs.com/rinvoq.html",
+    "generic_name": "upadacitinib Other brand names of upadacitinib include: Rinvoq, Rinvoq LQ Dosage form: extended-release tablets (15 mg, 30 mg, and 45 mg), oral solution (1 mg/mL) Drug class: Antirheumatics",
+    "brand_names": [],
+    "drug_class": [
+      "upadacitinib",
+      "Antirheumatics"
+    ],
+    "related_conditions": [
+      "Atopic Dermatitis",
+      "Crohn's Disease",
+      "Non-Radiographic Axial Spondyloarthritis"
+    ]
+  },
+  {
+    "drug_name": "Ravulizumab",
+    "url": "https://www.drugs.com/ravulizumab.html",
+    "generic_name": "ravulizumab-cwvz",
+    "brand_names": [
+      "name: Ultomiris Dosage form: intravenous injection (10 mg/mL",
+      "100mg/mL) Drug class: Selective immunosuppressants"
+    ],
+    "drug_class": [
+      "Ultomiris",
+      "Selective immunosuppressants"
+    ],
+    "related_conditions": [
+      "Paroxysmal Nocturnal Hemoglobinuria",
+      "hemolytic uremic syndrome",
+      "Neuromyelitis Optica Spectrum Disorder",
+      "myasthenia gravis",
+      "Diarrhea",
+      "neuromyelitis optica spectrum disorder",
+      "paroxysmal nocturnal hemoglobinuria",
+      "high blood pressure"
+    ]
+  }
+]
